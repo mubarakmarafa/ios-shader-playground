@@ -1,0 +1,29 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+
+# Build outputs
+build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.packages/
+
+# CocoaPods (unused here, keep ignored if added later)
+Pods/
+
+# Carthage (unused here)
+Carthage/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Misc
+.DS_Store
+*.swp
